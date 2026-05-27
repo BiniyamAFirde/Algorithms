@@ -1,0 +1,19 @@
+#Write the function alternate_case(s) that returns a new string where letters alternate between uppercase 
+# and lowercase, starting with uppercase. Non-letter characters do NOT affect the alternation — only letters flip the case state.
+
+def alternate_cases(s):
+    new=""
+    upper=True
+    for i in s:
+        if i.isalpha():
+            if upper:
+                new+=i.upper()
+                upper=False
+            else:
+                new+=i.lower()
+                upper=True
+        else:
+            new+=i
+    return new
+s="bnbnbnbnbn1b2n3b4n"
+print(alternate_cases(s))
