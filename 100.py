@@ -1,4 +1,5 @@
-# Definition for a binary tree node.
+# Binary Tree Algorthm Question Exercise from Leetcode
+#Definition for a binary tree node.
 # class TreeNode:
 #     def __init__(self, val=0, left=None, right=None):
 #         self.val = val
